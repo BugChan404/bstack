@@ -1,4 +1,4 @@
-# hstack
+# bstack
 
 [简体中文](README.zh-CN.md)
 
@@ -15,14 +15,14 @@ A collection of independent [Agent Skills](https://agentskills.io/) for software
 Run this from the project where you want to use the skill.
 
 ```sh
-npx skills add 0kochen/hstack --skill vis-e2e
+npx skills add BugChan404/bstack --skill vis-e2e
 ```
 
-Choose your agent and installation scope when prompted. To see the available skills before installing, run `npx skills add 0kochen/hstack --list`.
+Choose your agent and installation scope when prompted. To see the available skills before installing, run `npx skills add BugChan404/bstack --list`.
 
 **Manual install.** Copy the entire [vis-e2e directory](skills/vis-e2e) into your agent's skills folder. Keep the schemas, references, and examples alongside `SKILL.md`.
 
-**Plugin install.** Antigravity can load the collection with `agy plugin install https://github.com/0kochen/hstack`. To try the plugin in Claude Code from a local checkout, run `claude --plugin-dir /path/to/hstack`. Plugin commands may include the `hstack:` namespace.
+**Plugin install.** Antigravity can load the collection with `agy plugin install https://github.com/BugChan404/bstack`. To try the plugin in Claude Code from a local checkout, run `claude --plugin-dir /path/to/bstack`. Plugin commands may include the `bstack:` namespace.
 
 ## Try vis-e2e
 
@@ -47,6 +47,6 @@ The agent locates controls from the rendered screen. A partially covered button 
 
 See the [app defaults](skills/vis-e2e/examples/config.yaml), [search and filtering cases](skills/vis-e2e/examples/cases/search.yaml), [writing guide](skills/vis-e2e/references/authoring.md), and [execution guide](skills/vis-e2e/references/execution.md).
 
-## Extend hstack
+## Extend bstack
 
 Each directory under `skills/` is independently installable. See [Adding a skill](CONTRIBUTING.md) for the layout and local checks.

@@ -1,4 +1,4 @@
-# hstack
+# bstack
 
 [English](README.md)
 
@@ -15,14 +15,14 @@
 在需要使用技能的项目中运行以下命令。
 
 ```sh
-npx skills add 0kochen/hstack --skill vis-e2e
+npx skills add BugChan404/bstack --skill vis-e2e
 ```
 
-按提示选择 Agent 和安装范围。可先执行 `npx skills add 0kochen/hstack --list` 查看技能列表。
+按提示选择 Agent 和安装范围。可先执行 `npx skills add BugChan404/bstack --list` 查看技能列表。
 
 **手动安装**时，将 [vis-e2e 整个目录](skills/vis-e2e) 复制到 Agent 的技能目录，保留 `SKILL.md`、Schema、参考文档和示例的相对位置。
 
-**使用整包插件**时，Antigravity 可执行 `agy plugin install https://github.com/0kochen/hstack`。Claude Code 可通过 `claude --plugin-dir /path/to/hstack` 加载本地副本。插件形式的技能名可能带有 `hstack:` 前缀。
+**使用整包插件**时，Antigravity 可执行 `agy plugin install https://github.com/BugChan404/bstack`。Claude Code 可通过 `claude --plugin-dir /path/to/bstack` 加载本地副本。插件形式的技能名可能带有 `bstack:` 前缀。
 
 ## 试用 vis-e2e
 
@@ -47,6 +47,6 @@ Agent 根据画面定位控件。即使按钮露出的一角可以点击，只�
 
 参考[应用级配置](skills/vis-e2e/examples/config.yaml)、[商品搜索与筛选用例](skills/vis-e2e/examples/cases/search.yaml)、[编写指南](skills/vis-e2e/references/authoring.md)和[执行指南](skills/vis-e2e/references/execution.md)。
 
-## 扩展 hstack
+## 扩展 bstack
 
 在 `skills/` 下为每个技能建立独立目录。参见[新增技能与本地验证](CONTRIBUTING.md)。

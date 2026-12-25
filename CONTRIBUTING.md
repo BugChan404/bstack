@@ -21,7 +21,7 @@ claude plugin validate . --strict
 agy plugin validate . --strict
 ```
 
-For a portability check, enter an empty test project and run `npx skills add /path/to/hstack --skill <name>` with the actual path and name. Check that the installed skill resolves every reference, then try a representative task and a missing-prerequisite case. Schema validation alone cannot establish UI behavior.
+For a portability check, enter an empty test project and run `npx skills add /path/to/bstack --skill <name>` with the actual path and name. Check that the installed skill resolves every reference, then try a representative task and a missing-prerequisite case. Schema validation alone cannot establish UI behavior.
 
 ## Packaging
 
@@ -31,6 +31,6 @@ From a committed revision, create an installable plugin archive and a standalone
 
 ```sh
 mkdir -p dist
-git archive --format=zip -o dist/hstack.zip HEAD plugin.json .claude-plugin .cursor-plugin skills
+git archive --format=zip -o dist/bstack.zip HEAD plugin.json .claude-plugin .cursor-plugin skills
 git archive --format=zip -o dist/vis-e2e.zip HEAD:skills vis-e2e
 ```
